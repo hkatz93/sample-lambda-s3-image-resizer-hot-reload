@@ -11,10 +11,10 @@ locals {
 }
 
 # AWS profile
-provider "aws" {
-  region  = "us-east-1"
-  profile = "myuser-sso-admin"
-}
+# provider "aws" {
+#   region  = "us-east-1"
+#   profile = "myuser-sso-admin"
+# }
 
 # S3
 resource "aws_s3_bucket" "images_bucket" {
