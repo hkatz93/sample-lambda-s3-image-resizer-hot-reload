@@ -122,7 +122,7 @@ jobs:
 
       - name: Send a Slack notification
         if: failure() || github.event_name != 'pull_request'
-        uses: ravsamhq/notify-slack-action@v3
+        uses: ravsamhq/notify-slack-action@v2
         with:
           status: ${{ job.status }}
           token: ${{ secrets.GITHUB_TOKEN }}
